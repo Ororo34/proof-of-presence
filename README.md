@@ -26,7 +26,10 @@ These micro-signals are written to the blockchain, creating a **decentralized an
 | Blockchain Interaction | Solana Web3.js |
 | Wallet | Phantom / Solflare Integration |
 
-## ⚙️ Setup
+# Proof of Presence Demo
+
+A minimal demo showing how base station signals can be converted into blockchain proofs.
+
 
 ```bash
 # Clone the repo
@@ -34,6 +37,13 @@ git clone https://github.com/yourusername/proof-of-presence.git
 cd proof-of-presence
 
 node src/main.js
+```
+## Example Output
+
+```
+📡 Received signal: { deviceId: 'device-001', towerId: 'tower-A', signalStrength: -72, timestamp: 1730354400000 }
+✅ Proof generated: 3f1b91a97a0e...
+🔗 Proof written to chain. Current chain length: 1
 ```
 
 ## 🚀 How It Works
@@ -73,6 +83,11 @@ node src/main.js
 ## 🧑‍💻 Team
 
 - Developer: Ororo34 
+
+## 📄 Pitch Deck
+
+You can view the full project pitch here:  
+👉 [Proof of Presence Pitch Deck (PDF)](./pitch.pdf)
 
 ## 📬 Contact
 
